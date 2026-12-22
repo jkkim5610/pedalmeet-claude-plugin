@@ -35,9 +35,9 @@ description: PedalMeet 앱 전용. 실내 자전거(로라) 수업의 워크아�
 
 ## 2단계: 맞다고 하면 파일 만들기
 
-1. 아래 "워크아웃 JSON 꼴"대로 JSON을 쓰고 `workout.json`으로 저장한다.
-2. `python3 scripts/make_workout.py workout.json` 을 실행한다(이 스킬 폴더 안의 스크립트). 검사에 실패하면 고쳐서 다시 돌린다. 출력 폴더는 claude.ai에서는 `/mnt/user-data/outputs`가 기본이다.
-3. 만든 `.pedalmeet` 파일을 내려받을 수 있게 내놓고, 스크립트가 찍은 요약(총 시간, 구간 수, 예상 IF·TSS)을 한두 줄로 알린다.
+1. 아래 "워크아웃 JSON 꼴"대로 쓴 JSON을 `<이름>.pedalmeet` 파일로 바로 저장한다. 파일 이름은 `name`에서 공백과 `\ / : * ? " < > |`를 `_`로 바꾼 것이다. 저장할 폴더는 claude.ai에서는 `/mnt/user-data/outputs`, 그 밖에는 지금 폴더다.
+2. 저장하기 전에 아래 표의 한도에 맞는지 본다. 표에 없는 칸은 넣지 않는다. 한도를 넘는 값이 있으면 앱이 파일을 받지 않으니, 고치고 무엇을 고쳤는지 알린다.
+3. 만든 `.pedalmeet` 파일을 내려받을 수 있게 내놓고, 총 시간과 펼친 구간 수를 한 줄로 알린다.
 4. 여는 법을 알려 준다:
    - 아이폰: 파일을 길게 누르거나 열어서 공유 → **PedalMeet** → "워크아웃을 저장할까요?"에서 저장.
    - 안드로이드: 내려받은 파일을 열기(또는 공유) → **PedalMeet** → 저장.
@@ -47,6 +47,7 @@ description: PedalMeet 앱 전용. 실내 자전거(로라) 수업의 워크아�
 
 ```json
 {
+  "format": "pedalmeet-workout",
   "name": "포지션 리듬 A",
   "kind": "tempo",
   "steps": [
@@ -67,6 +68,7 @@ description: PedalMeet 앱 전용. 실내 자전거(로라) 수업의 워크아�
 
 | 칸 | 뜻과 한도 |
 | --- | --- |
+| `format` | 늘 `"pedalmeet-workout"` |
 | `name` | 1~30자. 표 제목(예: "스윗스팟 믹스 B"). 회원 이름은 넣지 않는다 |
 | `kind` | 선택. `recovery` `endurance` `tempo` `sweetspot` `threshold` `vo2max` `anaerobic` `sprint` `test` |
 | `steps` | 1~100개. 반복 묶음은 1개로 센다 |
@@ -74,11 +76,11 @@ description: PedalMeet 앱 전용. 실내 자전거(로라) 수업의 워크아�
 | `dur` | 초. 5~14,400 정수. "1분"=60, "30초"=30 |
 | `pm` | `steady`의 목표, FTP 대비 천분율. 74% → 740. 200~2,500 |
 | `hi` | `steady`에서 선택. 범위의 위쪽(‰). "68 – 76%" → `pm` 680, `hi` 760. `pm`보다 커야 함 |
-| `from` · `to` | `ramp`의 시작·끝(‰) |
-| `max` · `est` | `free`에서 선택. `max: true`면 "전력" |
+| `from` · `to` | `ramp`의 시작·끝(‰). 200~2,500 |
+| `max` · `est` | `free`에서 선택. `max: true`면 "전력". `est`는 예상 세기(‰) 200~3,000 |
 | `cad` | 선택. `{"low", "high"}` 30~200. 하나면 둘을 같게. `free`(파워 자유·전력)에도 쓸 수 있다 |
 | `dance` · `hood` | 선택. 참이면 댄싱(서서 타기)·후드. 둘 다 켤 수 있다 |
-| `role` | 선택. `warmup` 또는 `cooldown` |
+| `role` | `steady`·`ramp`에서 선택. `warmup` 또는 `cooldown` |
 | `label` | 선택. 1~12자 |
 | `count` | `repeat`의 반복 횟수 1~50 |
 | `repeat.steps` | 1~20개, `steady` `ramp` `free`만 (반복 안에 반복 없음) |

@@ -32,14 +32,14 @@ Claude shows the intervals it read, with the time, target, cadence, and position
 
 ## What you need
 
-- Claude's code execution feature, turned on in claude.ai. In Claude Code, you need Python 3.
+- Claude's code execution and file creation feature, turned on in claude.ai. Claude Code needs nothing extra.
 - The PedalMeet app
 
 ## What the plugin does on your system
 
-- It runs one Python script, `scripts/make_workout.py`, where Claude runs code: on your computer in Claude Code, or in Claude's code execution environment on claude.ai.
-- The script reads the workout JSON that Claude wrote, checks it, and writes one `.pedalmeet` file. It uses only the Python standard library.
-- The script doesn't use the network. The plugin has no hooks and no MCP servers.
+- The plugin contains instructions and two example workouts. It has no scripts, hooks, or MCP servers.
+- Claude writes one `.pedalmeet` file, which is plain JSON: in your current folder in Claude Code, or as a download on claude.ai.
+- The plugin doesn't connect to the network or send data to any other service.
 - Claude reads the photo in your conversation. The skill tells Claude to leave the names, heart rates, and dates of class members in the photo out of the file. Check the workout name and interval names before you share a file.
 
 ## License
@@ -81,14 +81,14 @@ Claude가 읽은 구간의 시간, 목표, 케이던스, 자세를 표로 보여
 
 ## 필요한 것
 
-- claude.ai에서는 Claude의 코드 실행 기능을 켜야 합니다. Claude Code에서는 Python 3이 필요합니다.
+- claude.ai에서는 Claude의 코드 실행과 파일 만들기 기능을 켜야 합니다. Claude Code에서는 따로 필요한 것이 없습니다.
 - PedalMeet 앱
 
 ## 플러그인이 하는 일
 
-- 파이썬 스크립트 `scripts/make_workout.py` 하나를 실행합니다. Claude Code에서는 내 컴퓨터에서, claude.ai에서는 Claude의 코드 실행 환경에서 돌아갑니다.
-- 스크립트는 Claude가 쓴 워크아웃 JSON을 읽어 검사하고 `.pedalmeet` 파일 하나를 씁니다. 파이썬 표준 라이브러리만 씁니다.
-- 스크립트는 네트워크를 쓰지 않습니다. 플러그인에는 훅과 MCP 서버가 없습니다.
+- 플러그인에는 지시문과 예제 워크아웃 두 개만 들어 있습니다. 스크립트, 훅, MCP 서버는 없습니다.
+- Claude가 `.pedalmeet` 파일(일반 JSON) 하나를 씁니다. Claude Code에서는 지금 폴더에, claude.ai에서는 내려받는 파일로 만듭니다.
+- 플러그인은 네트워크에 연결하거나 다른 서비스로 데이터를 보내지 않습니다.
 - 사진은 대화 안에서 Claude가 읽습니다. 스킬은 사진 속 회원의 이름, 심박, 날짜를 파일에 넣지 말라고 Claude에게 지시합니다. 파일을 남에게 보내기 전에 워크아웃 이름과 구간 이름을 확인해 주세요.
 
 ## 라이선스
