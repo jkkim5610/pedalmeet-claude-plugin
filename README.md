@@ -6,21 +6,6 @@ PedalMeet is an app for riding indoor trainers together over a video call. This 
 
 The iPhone app is in beta on TestFlight, and places are limited. The Android app is in a closed test. The skill talks to you in Korean.
 
-## Install
-
-**claude.ai**
-
-1. Open [Plugins](https://claude.ai/customize/plugins) and select **Add > Add marketplace**.
-2. Enter `jkkim5610/pedalmeet-claude-plugin`.
-3. Select **PedalMeet**, then **Add**.
-
-**Claude Code**
-
-```bash
-claude plugin marketplace add jkkim5610/pedalmeet-claude-plugin
-claude plugin install pedalmeet@pedalmeet-plugins
-```
-
 ## Examples
 
 Attach a photo of the workout table and write one of these:
@@ -73,21 +58,6 @@ Report problems or ask questions in [GitHub issues](https://github.com/jkkim5610
 PedalMeet은 화상통화를 하면서 평로라를 같이 타는 앱입니다. 이 플러그인에는 `pedalmeet-workout-photo` 스킬 하나가 들어 있습니다. 실내 자전거 수업의 워크아웃 표를 찍어 보내면 Claude가 표를 글로 옮겨 맞는지 물어봅니다. 맞다고 하면 PedalMeet 앱에서 열어 저장할 수 있는 `.pedalmeet` 파일을 만듭니다. 다른 앱에서는 이 파일을 열 수 없습니다.
 
 아이폰 앱은 TestFlight 베타이고 자리가 한정돼 있습니다. 안드로이드 앱은 비공개 테스트 중입니다.
-
-## 설치
-
-**claude.ai**
-
-1. [Plugins](https://claude.ai/customize/plugins)에서 **Add > Add marketplace**를 누릅니다.
-2. `jkkim5610/pedalmeet-claude-plugin`을 넣습니다.
-3. **PedalMeet**을 고르고 **Add**를 누릅니다.
-
-**Claude Code**
-
-```bash
-claude plugin marketplace add jkkim5610/pedalmeet-claude-plugin
-claude plugin install pedalmeet@pedalmeet-plugins
-```
 
 ## 사용 예시
 
