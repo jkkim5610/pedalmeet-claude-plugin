@@ -1,0 +1,106 @@
+{
+ "name": "포지션 리듬 A",
+ "kind": "tempo",
+ "steps": [
+  {
+   "type": "repeat",
+   "count": 3,
+   "steps": [
+    {
+     "type": "steady",
+     "dur": 90,
+     "pm": 620,
+     "cad": {
+      "low": 88,
+      "high": 88
+     },
+     "label": "시팅"
+    },
+    {
+     "type": "steady",
+     "dur": 120,
+     "pm": 740,
+     "cad": {
+      "low": 94,
+      "high": 94
+     },
+     "label": "후드",
+     "hood": true
+    },
+    {
+     "type": "steady",
+     "dur": 20,
+     "pm": 740,
+     "cad": {
+      "low": 115,
+      "high": 115
+     },
+     "label": "+회전"
+    },
+    {
+     "type": "steady",
+     "dur": 45,
+     "pm": 820,
+     "cad": {
+      "low": 66,
+      "high": 66
+     },
+     "label": "댄싱 1",
+     "dance": true
+    },
+    {
+     "type": "steady",
+     "dur": 150,
+     "pm": 680,
+     "hi": 760,
+     "cad": {
+      "low": 92,
+      "high": 92
+     },
+     "label": "드롭"
+    },
+    {
+     "type": "steady",
+     "dur": 25,
+     "pm": 920,
+     "cad": {
+      "low": 70,
+      "high": 70
+     },
+     "label": "댄싱 2",
+     "dance": true
+    },
+    {
+     "type": "steady",
+     "dur": 70,
+     "pm": 780,
+     "cad": {
+      "low": 96,
+      "high": 96
+     },
+     "label": "드롭"
+    },
+    {
+     "type": "steady",
+     "dur": 20,
+     "pm": 780,
+     "cad": {
+      "low": 125,
+      "high": 125
+     },
+     "label": "+회전"
+    },
+    {
+     "type": "steady",
+     "dur": 180,
+     "pm": 450,
+     "cad": {
+      "low": 78,
+      "high": 78
+     },
+     "label": "회복"
+    }
+   ]
+  }
+ ]
+}

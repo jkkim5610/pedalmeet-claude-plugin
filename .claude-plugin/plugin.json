@@ -1,0 +1,12 @@
+{
+  "name": "pedalmeet",
+  "displayName": "PedalMeet",
+  "version": "1.0.0",
+  "description": "For the PedalMeet app only. Turns a photo of an indoor cycling class workout table into a .pedalmeet workout file, after you confirm what Claude read.",
+  "author": {
+    "name": "PedalMeet"
+  },
+  "homepage": "https://testflight.apple.com/join/aHEJF7bu",
+  "repository": "https://github.com/jkkim5610/pedalmeet-claude-plugin",
+  "license": "MIT"
+}

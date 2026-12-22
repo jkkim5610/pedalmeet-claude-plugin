@@ -1,0 +1,146 @@
+{
+ "name": "스윗스팟 믹스 B",
+ "kind": "sweetspot",
+ "steps": [
+  {
+   "type": "steady",
+   "dur": 720,
+   "pm": 820,
+   "hi": 880,
+   "cad": {
+    "low": 86,
+    "high": 86
+   },
+   "label": "랩 1"
+  },
+  {
+   "type": "steady",
+   "dur": 150,
+   "pm": 450,
+   "cad": {
+    "low": 82,
+    "high": 82
+   },
+   "label": "회복"
+  },
+  {
+   "type": "steady",
+   "dur": 25,
+   "pm": 1180,
+   "cad": {
+    "low": 104,
+    "high": 104
+   }
+  },
+  {
+   "type": "steady",
+   "dur": 35,
+   "pm": 520,
+   "cad": {
+    "low": 84,
+    "high": 84
+   }
+  },
+  {
+   "type": "steady",
+   "dur": 50,
+   "pm": 1060,
+   "cad": {
+    "low": 98,
+    "high": 98
+   }
+  },
+  {
+   "type": "steady",
+   "dur": 40,
+   "pm": 520,
+   "cad": {
+    "low": 84,
+    "high": 84
+   }
+  },
+  {
+   "type": "steady",
+   "dur": 180,
+   "pm": 450,
+   "cad": {
+    "low": 82,
+    "high": 82
+   },
+   "label": "회복"
+  },
+  {
+   "type": "steady",
+   "dur": 360,
+   "pm": 930,
+   "hi": 990,
+   "cad": {
+    "low": 92,
+    "high": 92
+   },
+   "label": "랩 2"
+  },
+  {
+   "type": "steady",
+   "dur": 150,
+   "pm": 450,
+   "cad": {
+    "low": 82,
+    "high": 82
+   },
+   "label": "회복"
+  },
+  {
+   "type": "repeat",
+   "count": 2,
+   "steps": [
+    {
+     "type": "steady",
+     "dur": 25,
+     "pm": 1180,
+     "cad": {
+      "low": 104,
+      "high": 104
+     }
+    },
+    {
+     "type": "steady",
+     "dur": 35,
+     "pm": 520,
+     "cad": {
+      "low": 84,
+      "high": 84
+     }
+    },
+    {
+     "type": "steady",
+     "dur": 50,
+     "pm": 1060,
+     "cad": {
+      "low": 98,
+      "high": 98
+     }
+    },
+    {
+     "type": "steady",
+     "dur": 40,
+     "pm": 520,
+     "cad": {
+      "low": 84,
+      "high": 84
+     }
+    }
+   ]
+  },
+  {
+   "type": "steady",
+   "dur": 270,
+   "pm": 450,
+   "cad": {
+    "low": 82,
+    "high": 82
+   },
+   "label": "회복"
+  }
+ ]
+}
